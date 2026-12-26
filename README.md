@@ -2,8 +2,6 @@
 
 A beautiful, immersive, real-time music visualizer that synchronizes with Spotify playing locally on your PC and turns it into a reactive, synesthetic light show.
 
-> **Status:** Milestone 01 complete. The repository is initialized, tooling is configured, and a starter shell builds and runs. Spotify integration and audio-reactive visuals land in upcoming, separately committed milestones.
-
 ## Overview
 
 Spotify Synesthetic Visualizer is a React + TypeScript single-page app built with Vite. The goal is to connect to a listener's Spotify playback and render visuals that respond to the music in real time.
@@ -120,9 +118,3 @@ spotify-synesthetic-visualizer/
 - Before committing, confirm `git status` shows no `.env*` files, tokens, or build output.
 - The initial commit for this repository is `chore: initialize project`.
 
-## Roadmap
-
-- [x] Milestone 01: Project initialization, Git, tooling, starter shell
-- [ ] Spotify authentication and playback integration
-- [ ] Audio analysis and synesthetic visual engine
-- [ ] Visual presets, settings, and polish
