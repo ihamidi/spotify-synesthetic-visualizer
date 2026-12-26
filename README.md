@@ -1,6 +1,6 @@
 # Spotify Synesthetic Visualizer
 
-A browser-based audio visualizer that turns Spotify playback into a reactive, synesthetic light show.
+A beautiful, immersive, real-time music visualizer that synchronizes with Spotify playing locally on your PC and turns it into a reactive, synesthetic light show.
 
 > **Status:** Milestone 01 complete. The repository is initialized, tooling is configured, and a starter shell builds and runs. Spotify integration and audio-reactive visuals land in upcoming, separately committed milestones.
 
